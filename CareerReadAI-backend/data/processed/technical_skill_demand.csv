@@ -1,0 +1,179 @@
+skill_name,occupation_count,in_demand_count,demand_score
+Python,16,13,0.8125
+Azure,16,13,0.8125
+SQL,16,12,0.75
+Linux,16,12,0.75
+AWS,15,11,0.6875
+Java,16,10,0.625
+Git,15,8,0.5
+Atlassian JIRA,14,7,0.4375
+JavaScript,15,7,0.4375
+Firewall software,6,6,0.375
+GitHub,15,6,0.375
+Terraform,6,6,0.375
+C++,15,6,0.375
+Kubernetes,7,6,0.375
+Kafka,14,5,0.3125
+PowerShell,14,5,0.3125
+Jenkins,7,5,0.3125
+Microsoft Active Directory,7,4,0.25
+Docker,15,4,0.25
+C#,15,4,0.25
+Snowflake,5,4,0.25
+Spark,13,4,0.25
+HTML,12,4,0.25
+Spring Framework,12,4,0.25
+Power BI,6,4,0.25
+Go,14,4,0.25
+CSS,11,4,0.25
+TypeScript,4,3,0.1875
+Hadoop,14,3,0.1875
+Tableau,14,3,0.1875
+React,9,3,0.1875
+NoSQL,15,3,0.1875
+PostgreSQL,14,3,0.1875
+R,12,3,0.1875
+ServiceNow,6,3,0.1875
+RESTful API,3,3,0.1875
+Ansible,14,3,0.1875
+Bash,16,3,0.1875
+Angular,12,3,0.1875
+C,15,2,0.125
+macOS,13,2,0.125
+PyTorch,3,2,0.125
+Node.js,13,2,0.125
+MySQL,14,2,0.125
+SAS,13,2,0.125
+MongoDB,15,2,0.125
+Microsoft Windows,14,2,0.125
+Microsoft SQL Server,16,2,0.125
+Scala,13,2,0.125
+Scikit-learn,2,2,0.125
+Splunk Enterprise,16,2,0.125
+pandas,2,2,0.125
+TensorFlow,3,2,0.125
+UNIX,16,2,0.125
+Adobe Illustrator,7,1,0.0625
+Oracle Database,13,1,0.0625
+MITRE ATT&CK software,1,1,0.0625
+Salesforce,10,1,0.0625
+Vue.js,3,1,0.0625
+TestNG,1,1,0.0625
+SQL Server Integration Services,12,1,0.0625
+Adobe Creative Cloud,6,1,0.0625
+Microsoft Visual Studio,13,1,0.0625
+Azure DevOps,1,1,0.0625
+Microsoft Windows Server,14,1,0.0625
+Transact-SQL,12,1,0.0625
+eMASS,1,1,0.0625
+NumPy,1,1,0.0625
+Oracle PL/SQL,12,1,0.0625
+MATLAB,14,1,0.0625
+SAP,12,1,0.0625
+PHP,14,1,0.0625
+Playwright,1,1,0.0625
+iOS,4,1,0.0625
+Postman,1,1,0.0625
+AWS SageMaker,1,1,0.0625
+AWS CloudFormation,13,1,0.0625
+Prometheus,3,1,0.0625
+PySpark,1,1,0.0625
+jQuery,11,1,0.0625
+RDBMS,1,1,0.0625
+REST Assured,1,1,0.0625
+Azure Data Factory,1,1,0.0625
+LangChain,1,1,0.0625
+Single sign-on SSO,1,1,0.0625
+Selenium,11,1,0.0625
+Figma,3,1,0.0625
+Vector database software,1,1,0.0625
+Hugging Face,1,1,0.0625
+GraphQL,3,1,0.0625
+Grafana Labs Grafana Cloud,3,1,0.0625
+Apache JMeter,1,1,0.0625
+Shell script,16,1,0.0625
+Informatica,3,1,0.0625
+JSON,14,1,0.0625
+WordPress,2,1,0.0625
+Amazon Redshift,14,1,0.0625
+XML,13,1,0.0625
+Appium,1,1,0.0625
+JavaScript framework software,1,1,0.0625
+Airflow,6,1,0.0625
+Adobe XD,1,1,0.0625
+Web application software,1,1,0.0625
+Adobe Photoshop,8,1,0.0625
+Tenable Nessus,1,1,0.0625
+Border Gateway Protocol BGP,6,1,0.0625
+Swift,12,0,0.0
+Red Hat Enterprise Linux,14,0,0.0
+UNIX Shell,15,0,0.0
+VBA,12,0,0.0
+Teradata Database,15,0,0.0
+Red Hat OpenShift,11,0,0.0
+Redis,4,0,0.0
+Ruby,16,0,0.0
+Slack,7,0,0.0
+Zoom,3,0,0.0
+SAP ERP,2,0,0.0
+Workday software,1,0,0.0
+Trimble SketchUp Pro,7,0,0.0
+Tomcat,13,0,0.0
+Yardi software,1,0,0.0
+SQL Server Reporting Services,13,0,0.0
+SVN,13,0,0.0
+Safari,1,0,0.0
+Visual Basic,14,0,0.0
+.NET,12,0,0.0
+Puppet,14,0,0.0
+Perl,16,0,0.0
+Elasticsearch,15,0,0.0
+Eclipse IDE,13,0,0.0
+ESRI ArcGIS software,12,0,0.0
+Django,13,0,0.0
+Dassault Systemes SolidWorks,3,0,0.0
+Cisco Webex,10,0,0.0
+Chef,14,0,0.0
+Cassandra,14,0,0.0
+Bootstrap,3,0,0.0
+Bentley MicroStation,4,0,0.0
+Autodesk Revit,5,0,0.0
+Autodesk AutoCAD,4,0,0.0
+Atlassian Confluence,14,0,0.0
+Atlassian Bitbucket,4,0,0.0
+Android,6,0,0.0
+Amazon EC2,13,0,0.0
+Amazon DynamoDB,12,0,0.0
+Alteryx software,2,0,0.0
+Adobe InDesign,5,0,0.0
+Adobe After Effects,5,0,0.0
+Adobe Acrobat,10,0,0.0
+ASP.NET,12,0,0.0
+ASP,12,0,0.0
+Epic Systems,9,0,0.0
+GitLab,4,0,0.0
+Google Analytics,10,0,0.0
+Marketo Marketing Automation,6,0,0.0
+Oracle SQL Developer,4,0,0.0
+Oracle Primavera Enterprise Project Portfolio Management,8,0,0.0
+Oracle PeopleSoft,10,0,0.0
+Oracle Cloud software,3,0,0.0
+Mozilla Firefox,1,0,0.0
+Microsoft Teams,7,0,0.0
+Microsoft Team Foundation Server,3,0,0.0
+Microsoft Power Platform software,2,0,0.0
+AJAX,12,0,0.0
+Maven,12,0,0.0
+MEDITECH software,3,0,0.0
+Google Docs,7,0,0.0
+Looker,2,0,0.0
+JUnit,11,0,0.0
+J2EE,7,0,0.0
+IBM WebSphere MQ,3,0,0.0
+IBM SPSS Statistics,11,0,0.0
+IBM DB2,8,0,0.0
+HubSpot software,2,0,0.0
+Hive,14,0,0.0
+Hibernate ORM,11,0,0.0
+Google Sheets,2,0,0.0
+Microsoft Power Automate,1,0,0.0

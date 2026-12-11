@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Generated desktop builds
+build/
+dist/
+releases/
+
+# Private and raw datasets
+CareerReadAI-backend/data/raw/
+CareerReadAI-backend/data/processed/resume_skills.csv
+
+# Personal files
+temp/
+*.pdf
+
+# Archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+CareerReadAI-backend/data/processed/role_jds/

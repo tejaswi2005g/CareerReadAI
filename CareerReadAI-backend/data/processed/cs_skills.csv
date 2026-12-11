@@ -1,0 +1,180 @@
+Workplace Example,hot_technology,in_demand
+AJAX,Y,N
+Adobe Acrobat,Y,N
+Adobe After Effects,Y,N
+Adobe Creative Cloud software,Y,Y
+Adobe Illustrator,Y,Y
+Adobe InDesign,Y,N
+Adobe Photoshop,Y,Y
+Adobe XD,N,Y
+Alteryx software,Y,N
+Amazon DynamoDB,Y,N
+Amazon Elastic Compute Cloud EC2,Y,N
+Amazon Redshift,Y,Y
+Amazon Web Services AWS CloudFormation,Y,Y
+Amazon Web Services AWS SageMaker,N,Y
+Amazon Web Services AWS software,Y,Y
+Ansible software,Y,Y
+Apache Airflow,Y,Y
+Apache Cassandra,Y,N
+Apache Hadoop,Y,Y
+Apache Hive,Y,N
+Apache JMeter,N,Y
+Apache Kafka,Y,Y
+Apache Maven,Y,N
+Apache Spark,Y,Y
+Apache Subversion SVN,Y,N
+Apache Tomcat,Y,N
+Appium,N,Y
+Apple Safari,Y,N
+Apple iOS,Y,Y
+Apple macOS,Y,Y
+Atlassian Bitbucket,Y,N
+Atlassian Confluence,Y,N
+Atlassian JIRA,Y,Y
+Autodesk AutoCAD,Y,N
+Autodesk Revit,Y,N
+Bash,Y,Y
+Bentley MicroStation,Y,N
+Bootstrap,Y,N
+Border Gateway Protocol BGP,Y,Y
+C,Y,Y
+C#,Y,Y
+C++,Y,Y
+Cascading style sheets CSS,Y,Y
+Chef,Y,N
+Cisco Webex,Y,N
+Dassault Systemes SolidWorks,Y,N
+Django,Y,N
+Docker,Y,Y
+ESRI ArcGIS software,Y,N
+Eclipse IDE,Y,N
+Elasticsearch,Y,N
+Epic Systems,Y,N
+Extensible markup language XML,Y,Y
+Figma,Y,Y
+Firewall software,N,Y
+Git,Y,Y
+GitHub,Y,Y
+GitLab,Y,N
+Go,Y,Y
+Google Analytics,Y,N
+Google Android,Y,N
+Google Angular,Y,Y
+Google Docs,Y,N
+Google Looker Analytics,Y,N
+Google Sheets,Y,N
+Grafana Labs Grafana Cloud,Y,Y
+GraphQL,Y,Y
+Hibernate ORM,Y,N
+HubSpot software,Y,N
+Hugging Face,N,Y
+Hypertext markup language HTML,Y,Y
+IBM DB2,Y,N
+IBM SPSS Statistics,Y,N
+IBM Terraform,Y,Y
+IBM WebSphere MQ,Y,N
+Informatica software,Y,Y
+JUnit,Y,N
+JavaScript,Y,Y
+JavaScript Object Notation JSON,Y,Y
+JavaScript framework software,N,Y
+Jenkins CI,Y,Y
+Kubernetes,Y,Y
+LangChain,N,Y
+Linux,Y,Y
+MEDITECH software,Y,N
+MITRE ATT&CK software,N,Y
+Marketo Marketing Automation,Y,N
+Microsoft .NET Framework,Y,N
+Microsoft ASP.NET,Y,N
+Microsoft Active Directory,Y,Y
+Microsoft Active Server Pages ASP,Y,N
+Microsoft Azure Data Factory,N,Y
+Microsoft Azure DevOps Services,N,Y
+Microsoft Azure software,Y,Y
+Microsoft Playwright,N,Y
+Microsoft Power Automate,Y,N
+Microsoft Power BI,Y,Y
+Microsoft Power Platform software,Y,N
+Microsoft PowerShell,Y,Y
+Microsoft SQL Server,Y,Y
+Microsoft SQL Server Integration Services SSIS,Y,Y
+Microsoft SQL Server Reporting Services SSRS,Y,N
+Microsoft Team Foundation Server,Y,N
+Microsoft Teams,Y,N
+Microsoft Visual Basic,Y,N
+Microsoft Visual Basic for Applications VBA,Y,N
+Microsoft Visual Studio,Y,Y
+Microsoft Windows,Y,Y
+Microsoft Windows Server,Y,Y
+MongoDB,Y,Y
+Mozilla Firefox,Y,N
+MySQL,Y,Y
+NoSQL,Y,Y
+Node.js,Y,Y
+NumPy,N,Y
+Oracle Cloud software,Y,N
+Oracle Database,Y,Y
+Oracle Java,Y,Y
+Oracle Java 2 Platform Enterprise Edition J2EE,Y,N
+Oracle PL/SQL,Y,Y
+Oracle PeopleSoft,Y,N
+Oracle Primavera Enterprise Project Portfolio Management,Y,N
+Oracle SQL Developer,Y,N
+PHP,Y,Y
+Perl,Y,N
+PostgreSQL,Y,Y
+Postman,N,Y
+Prometheus,Y,Y
+Puppet,Y,N
+PySpark,N,Y
+PyTorch,Y,Y
+Python,Y,Y
+R,Y,Y
+REST Assured,N,Y
+RESTful API,N,Y
+React,Y,Y
+Red Hat Enterprise Linux,Y,N
+Red Hat OpenShift,Y,N
+Redis,Y,N
+Relational database management system software,N,Y
+Ruby,Y,N
+SAP ERP,Y,N
+SAP software,Y,Y
+SAS,Y,Y
+Salesforce software,Y,Y
+Scala,Y,Y
+Scikit-learn,N,Y
+Selenium,Y,Y
+ServiceNow,Y,Y
+Shell script,Y,Y
+Single sign-on SSO,N,Y
+Slack,Y,N
+Snowflake,Y,Y
+Splunk Enterprise,Y,Y
+Spring Boot,Y,Y
+Spring Framework,Y,Y
+Structured query language SQL,Y,Y
+Swift,Y,N
+Tableau,Y,Y
+Tenable Nessus,N,Y
+TensorFlow,Y,Y
+Teradata Database,Y,N
+TestNG,N,Y
+The MathWorks MATLAB,Y,Y
+Transact-SQL,Y,Y
+Trimble SketchUp Pro,Y,N
+TypeScript,Y,Y
+UNIX,Y,Y
+UNIX Shell,Y,N
+Vector database software,N,Y
+Vue.js,Y,Y
+Web application software,N,Y
+WordPress,Y,Y
+Workday software,Y,N
+Yardi software,Y,N
+Zoom,Y,N
+eMASS,N,Y
+jQuery,Y,Y
+pandas,N,Y
